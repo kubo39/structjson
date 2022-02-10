@@ -1,0 +1,6 @@
+name "structjson"
+description "A minimal D application."
+authors "tynuk"
+copyright "Copyright © 2022, tynuk"
+license "proprietary"
+targetType "library"
